@@ -1,0 +1,21 @@
+{
+  "brand": "SerpApi",
+  "domain": "serpapi.com",
+  "markets": [
+    "KR",
+    "US"
+  ],
+  "jobRole": "Developer Advocate (Korean)",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-23T10:26:32.895Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

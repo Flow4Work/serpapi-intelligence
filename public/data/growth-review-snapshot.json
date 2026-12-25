@@ -1,0 +1,197 @@
+{
+  "checkedAt": "2026-12-23",
+  "ratings": [
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "G2",
+      "rating": 4.8,
+      "reviewCount": 32,
+      "url": "https://www.g2.com/products/serpapi-serpapi/reviews",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 96
+      }
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 4.9,
+      "reviewCount": 108,
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 97
+      }
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Capterra",
+      "rating": 5,
+      "reviewCount": 68,
+      "url": "https://www.capterra.com/p/252831/SerpApi",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 97
+      }
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Software Advice",
+      "rating": 5,
+      "reviewCount": 68,
+      "url": "https://www.softwareadvice.com/data-extraction/serpapi-profile",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 97
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-6b009c4422",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "Quick onboarding",
+        "빠른 온보딩"
+      ],
+      "summary": [
+        "Quick onboarding, well documented, and the product does exactly what it promises.",
+        "온보딩이 빠르고 문서가 잘 되어 있으며 제품이 기대한 대로 정확히 동작한다고 평가했다."
+      ]
+    },
+    {
+      "id": "tp-6aec316f75",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "The best",
+        "최고"
+      ],
+      "summary": [
+        "The reviewer calls it the best and praises the customer service.",
+        "최고라는 평가와 함께 고객 응대가 훌륭하다고 언급했다."
+      ]
+    },
+    {
+      "id": "tp-6ae3c08db3",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "Best product in the market",
+        "시장 최고의 제품"
+      ],
+      "summary": [
+        "Best product in the market with great customer service.",
+        "시장 최고의 제품이며 고객 서비스도 훌륭하다고 평가했다."
+      ]
+    },
+    {
+      "id": "tp-6ad1f81ccb",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "Best customer care ever!",
+        "역대 최고의 고객 케어"
+      ],
+      "summary": [
+        "Praises the customer care as the best ever experienced.",
+        "고객 케어가 지금까지 받아본 것 중 최고라고 칭찬했다."
+      ]
+    },
+    {
+      "id": "tp-6acfb0e0bb",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "What an incredible resource",
+        "정말 대단한 자료"
+      ],
+      "summary": [
+        "The help desk is fast and over-delivers; the reviewer highly recommends the service.",
+        "헬프 데스크가 빠르고 기대 이상으로 대응하며 서비스를 적극 추천한다고 밝혔다."
+      ]
+    },
+    {
+      "id": "tp-6aba206481",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "System is amazing and results are very…",
+        "시스템이 훌륭하고 결과도 매우 좋음"
+      ],
+      "summary": [
+        "Results are very good and the API also works with Claude, which outsources its search to SerpApi.",
+        "검색 결과가 매우 좋고, 검색을 SerpApi에 맡기는 Claude와도 연동된다고 언급했다."
+      ]
+    },
+    {
+      "id": "tp-6a7777898b",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "Great product!",
+        "훌륭한 제품"
+      ],
+      "summary": [
+        "Used extensively for SEO, AI and LLM-grounding information in search results.",
+        "SEO와 AI, LLM 그라운딩 정보를 파악하는 데 광범위하게 활용한다고 밝혔다."
+      ]
+    },
+    {
+      "id": "tp-6a4f15eb18",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "rating": 5,
+      "titleI18n": [
+        "Very solid SaaS product",
+        "매우 탄탄한 SaaS 제품"
+      ],
+      "summary": [
+        "Easy to start and scale; happy with Google Lens and standard Google search results.",
+        "도입과 확장이 쉬우며 Google Lens와 일반 Google 검색 결과에 만족한다고 평가했다."
+      ]
+    },
+    {
+      "id": "cap-9f1a20",
+      "topic": "support",
+      "url": "https://www.capterra.com/p/252831/SerpApi/reviews",
+      "rating": 5,
+      "titleI18n": [
+        "Easy Integration, Exceptionally Fast Support",
+        "쉬운 통합과 exceptionally 빠른 지원"
+      ],
+      "summary": [
+        "A founder review headlined by easy integration and exceptionally fast support.",
+        "창업자 리뷰로, 통합이 쉽고 지원이 유난히 빠르다는 평가다."
+      ]
+    }
+  ]
+}

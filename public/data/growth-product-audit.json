@@ -1,0 +1,153 @@
+{
+  "checkedAt": "2026-12-23",
+  "source": "https://serpapi.com",
+  "sourceRead": "2026-12-23T00:00:00Z",
+  "notes": "Official claims are the company's own public numbers. Top terms are a Vaneform search-visibility sample (monthly searches). Audit issues were observed on public pages.",
+  "uniqueVisitors": 232448,
+  "perkOpens": 99.97,
+  "registeredUsers": 232448,
+  "livePerks": 5,
+  "monthlyVisitors": 716920,
+  "monthlyOpens": 0,
+  "catalogueCount": 15,
+  "top": [
+    [
+      "serpapi",
+      87520
+    ],
+    [
+      "serp api",
+      26970
+    ],
+    [
+      "serpapi api key",
+      1790
+    ],
+    [
+      "serpapi key",
+      1530
+    ],
+    [
+      "serapi",
+      1760
+    ]
+  ],
+  "issues": [
+    {
+      "id": "korean-localization-gap",
+      "severity": "high",
+      "url": "https://serpapi.com/",
+      "title": "The Korean market is served in English only, even though a Korean Developer Advocate is being hired to localize it",
+      "titleKo": "한국어 디벨로퍼 애드보킷을 뽑으면서 정작 한국어 페이지는 하나도 없다",
+      "reproduce": "Open https://serpapi.com/, https://serpapi.com/pricing and https://serpapi.com/search-api, check the page source for the <html lang> attribute and hreflang links, and search the visible copy for Korean text.",
+      "reproduceKo": "https://serpapi.com/, https://serpapi.com/pricing, https://serpapi.com/search-api를 열고 소스에서 <html lang> 속성과 hreflang 링크를 확인한 뒤, 화면 문구에 한국어가 있는지 살펴본다.",
+      "observed": "All three pages return lang=\"en\" with no hreflang alternates and zero Korean characters in the copy (checked programmatically against the Unicode Hangul range). The Korean Developer Advocate posting asks that person to 'translate and localize SerpApi's marketing pages, documentation, and core content'.",
+      "observedKo": "세 페이지 모두 lang=\"en\"이고 hreflang 대체 링크가 없으며, 문구에 한글 문자가 한 글자도 없다(유니코드 한글 범위로 프로그래밍 검사). 한국어 디벨로퍼 애드보킷 공고는 '마케팅 페이지, 문서, 핵심 콘텐츠를 한국어로 번역·현지화'하라고 명시한다.",
+      "impact": "Korean-speaking buyers (South Korea is already 4.0% of estimated visits, the 5th country in Vaneform's estimate) have to evaluate pricing and docs in English, so the role has to build a Korean footprint from zero with no localized landing page to point to.",
+      "impactKo": "한국어 사용자(이미 Vaneform 추정 방문의 4.0%로 5위 국가)가 요금제와 문서를 영어로 판단해야 한다. 지원자는 '한국어 유입 자산이 전혀 없는 상태'에서 시작해야 하고, 안내할 한국어 랜딩 페이지도 없다.",
+      "recommendation": "Ship two Korean pages first (a Korean pricing page and a Korean Google Search API landing page) plus a Korean quick-start doc, before translating the whole site.",
+      "recommendationKo": "사이트 전체 번역보다는 한국어 요금제 페이지, 한국어 구글 검색 API 랜딩, 한국어 퀵스타트 문서 세 개를 먼저 내는 순서가 효율적이다.",
+      "screenshot": null
+    },
+    {
+      "id": "api-menu-flood",
+      "severity": "medium",
+      "url": "https://serpapi.com/",
+      "title": "The top 'APIs' menu is one flat list of 213 API links that appears before the hero pitch",
+      "titleKo": "상단 'APIs' 메뉴가 213개 API 링크를 한 줄로 늘어놓아 첫 화면부터 카탈로그가 나온다",
+      "reproduce": "Open https://serpapi.com/, expand the 'APIs' navigation menu, or read the page source: count the unique href values that end in '-api'. Then read the first screen of text content.",
+      "reproduceKo": "https://serpapi.com/를 열고 상단 'APIs' 메뉴를 펼치거나 소스를 읽어 '-api'로 끝나는 고유 href 개수를 센다. 이어서 첫 화면의 텍스트가 무엇으로 시작하는지 본다.",
+      "observed": "The menu lists 213 distinct API links in one ungrouped run, from 'Google Search API' to 'Zillow Property API'. The first roughly 5,000 characters of the page's text content are that list; the Google Search API pitch ('Scrape Google and other search engines from our fast, easy, and complete API') starts after it.",
+      "observedKo": "메뉴가 'Google Search API'부터 'Zillow Property API'까지 213개 API 링크를 그룹 없이 나열한다. 페이지 텍스트의 앞 약 5,000자가 이 목록이고, 'Scrape Google and other search engines...'라는 핵심 문구는 그 뒤에야 나온다.",
+      "impact": "A first-time visitor who came for one product (Google Search API, or an AI-agent integration) lands in a catalogue of 200+ engines; the newer AI-agent integrations (Claude, ChatGPT/Codex, Cursor, MCP) compete for attention with long-tail retail APIs.",
+      "impactKo": "구글 검색 API 하나 또는 AI 에이전트 통합을 찾아온 신규 방문자가 200개가 넘는 카탈로그를 먼저 마주한다. 새로 밀고 있는 AI 에이전트 통합(Claude, ChatGPT/Codex, Cursor, MCP)이 롱테일 리테일 API와 같은 무게로 섞여 있다.",
+      "recommendation": "Show a curated default group of about 10-12 APIs (Google Search, AI Overview, AI Mode, Maps, Shopping, News, Scholar, Naver, YouTube + AI agents) with a single 'All 213 APIs' link, and keep the search box inside the menu.",
+      "recommendationKo": "기본 메뉴는 10~12개(구글 검색, AI Overview, AI 모드, 지도, 쇼핑, 뉴스, 학술, 네이버, 유튜브 + AI 에이전트 통합)만 보여주고 '전체 213개 API' 링크 한 줄로 나머지를 넘기며, 검색창은 메뉴 안에 유지하는 편이 좋다.",
+      "screenshot": null
+    },
+    {
+      "id": "free-tier-250-searches",
+      "severity": "medium",
+      "url": "https://serpapi.com/pricing",
+      "title": "The free tier is 250 searches per month with no larger time-limited trial",
+      "titleKo": "무료 티어는 월 250건뿐이고, 더 큰 체험용 트라이얼이 없다",
+      "reproduce": "Open https://serpapi.com/pricing and read the Free card, then the Starter card. Look for any trial wording or an annual billing option.",
+      "reproduceKo": "https://serpapi.com/pricing를 열어 Free 카드와 그 옆의 Starter 카드를 읽는다. 트라이얼 관련 문구나 연간 결제 옵션이 있는지도 찾아본다.",
+      "observed": "Free is '$0 / month' with '250 searches per month' and '50 throughput per hour'; Starter is $25/month for 1,000 searches. The page says 'Month-to-month. Cancel anytime.' and contains no mention of annual or yearly billing. The FAQ adds a refund only within 7 days unless more than 20% of searches were used.",
+      "observedKo": "Free는 '$0 / month'에 '월 250검색', '시간당 50건'이고 Starter는 1,000검색에 월 $25다. 페이지에는 'Month-to-month. Cancel anytime.'만 있고 연간 결제 언급이 없다. FAQ에는 검색의 20% 이상을 쓰지 않은 경우에 한해 7일 이내 환불이라고 적혀 있다.",
+      "impact": "An AI agent or RAG prototype that calls search on every user turn burns 250 searches in a day, so evaluators hit the ceiling before judging result quality; there is also no annual price to reward teams that commit.",
+      "impactKo": "사용자 턴마다 검색을 호출하는 AI 에이전트·RAG 프로토타입은 하루면 250건을 다 쓴다. 품질을 판단하기 전에 한도에 부딪히고, 팀 단위 장기 약정을 유도할 연간 요금도 없다.",
+      "recommendation": "Add a one-time evaluation credit (for example 1,000 searches valid for 30 days) for new sign-ups and show cost per 1,000 searches next to each tier, since Serper publicly advertises $1.00 per 1k credits.",
+      "recommendationKo": "신규 가입자에게 30일짜리 일회성 체험 크레딧(예: 1,000검색)을 주고, 각 플랜 옆에 1,000검색당 단가를 표시하는 것이 좋다. Serper가 이미 1,000건당 $1.00를 공개 홍보하고 있다.",
+      "screenshot": null
+    },
+    {
+      "id": "pricing-no-plan-matrix",
+      "severity": "low",
+      "url": "https://serpapi.com/pricing",
+      "title": "The pricing page has no plan-by-feature matrix and does not say which plan adds the Legal Shield",
+      "titleKo": "요금제 페이지에 기능 비교표가 없고, 어느 플랜부터 Legal Shield가 붙는지 카드에는 안 보인다",
+      "reproduce": "Open https://serpapi.com/pricing and read the six plan cards top to bottom; then search the page for a comparison table, a cost calculator input, and for the terms 'annual' and 'compare'.",
+      "reproduceKo": "https://serpapi.com/pricing를 열어 플랜 카드 6개를 위에서 아래로 읽는다. 이어서 페이지에서 비교표, 비용 계산기 입력창, 'annual', 'compare'라는 단어를 찾아본다.",
+      "observed": "Each card shows only the monthly price, searches per month and hourly throughput. No feature comparison table exists (the string 'compare' appears 0 times in the page HTML), there is no calculator, and 'annual' appears 0 times. U.S. Legal Shield and ZeroTrace Mode are described in popovers repeating a generic sentence on every card. Only the FAQ states that the Legal Shield is 'Included with the Production Plan and above'.",
+      "observedKo": "카드에는 월 요금, 월 검색 수, 시간당 처리량만 있다. 기능 비교표가 없고('compare' 문자열이 HTML에 0회), 계산기도 없으며 'annual'도 0회다. U.S. Legal Shield와 ZeroTrace Mode는 모든 카드에 같은 문장이 반복되는 팝오버로만 설명된다. Legal Shield가 'Production 플랜 이상 포함'이라는 사실은 FAQ에만 있다.",
+      "impact": "A buyer cannot tell from the cards why Production ($150) is worth 6x Starter ($25) beyond volume, and must read the FAQ to learn that the legal protection starts at Production.",
+      "impactKo": "구매자는 카드만 봐서는 Production($150)이 Starter($25) 대비 볼륨 외에 무엇이 좋은지 알 수 없고, 법적 보호가 Production부터라는 점도 FAQ를 읽어야 알게 된다.",
+      "recommendation": "Add a compact matrix under the cards (Legal Shield, ZeroTrace, throughput, support) and a 'monthly searches' input that recommends a plan.",
+      "recommendationKo": "카드 아래에 Legal Shield, ZeroTrace, 처리량, 지원 수준을 담은 짧은 비교표를 넣고, '월 검색량'을 입력하면 플랜을 추천해 주는 입력창을 붙이면 된다.",
+      "screenshot": null
+    },
+    {
+      "id": "korean-role-apply-by-email",
+      "severity": "low",
+      "url": "https://serpapi.com/careers/korean-developer-advocate",
+      "title": "The Korean role accepts applications only by email and does not state the contract type for Korea-based hires on the posting header",
+      "titleKo": "한국어 공고는 이메일 지원만 받고, 공고 상단에 한국 거주 지원자의 계약 형태가 안 적혀 있다",
+      "reproduce": "Open https://serpapi.com/careers/korean-developer-advocate and look for an application form or ATS link, then read the header line and the paragraph about hiring outside Austin.",
+      "reproduceKo": "https://serpapi.com/careers/korean-developer-advocate를 열어 지원서 양식이나 ATS 링크가 있는지 보고, 헤더 줄과 오스틴 외 지역 채용 관련 문단을 읽는다.",
+      "observed": "The header reads 'Remote-first | Full-time | 100K - 125K a year'. There is no form and no ATS link: the posting ends with 'Send us your resume at careers@serpapi.com' (the JobPosting JSON-LD lists the same email as applicationContact). The contract note is buried in the Perks section: 'For those outside Austin, TX, we typically hire as independent contractors'. No working-timezone or contractor terms are given.",
+      "observedKo": "헤더는 'Remote-first | Full-time | 100K - 125K a year'다. 지원서 양식도 ATS 링크도 없고, 공고는 'Send us your resume at careers@serpapi.com'으로 끝난다(JobPosting 구조화 데이터의 applicationContact도 같은 이메일). 계약 형태는 Perks 문단 안에 'For those outside Austin, TX, we typically hire as independent contractors'로 묻혀 있고, 근무 시간대나 계약 조건은 없다.",
+      "impact": "A Korean applicant cannot tell from the top of the posting whether the job is employment or a contractor engagement, and there is no structured way to show Korean-language writing samples relevant to the role.",
+      "impactKo": "한국 지원자는 공고 첫 화면만으로는 근로계약인지 프리랜서 계약인지 알 수 없고, 이 직무에서 중요한 한국어 글쓰기 샘플을 보여줄 정식 제출 경로도 없다.",
+      "recommendation": "State the contract type and timezone expectation in the header and add a short application form (or ATS link) with a field for Korean writing or community samples.",
+      "recommendationKo": "헤더에 계약 형태와 근무 시간대 기대치를 적고, 한국어 글쓰기·커뮤니티 활동 샘플을 낼 수 있는 항목이 있는 짧은 지원 양식(또는 ATS 링크)을 붙이는 것이 좋다.",
+      "screenshot": null
+    }
+  ],
+  "officialClaims": [
+    {
+      "label": "Average total compensation per team member",
+      "labelKo": "팀원 1인당 평균 총보상",
+      "display": "$232,448 / year",
+      "value": 232448,
+      "sourceUrl": "https://serpapi.com/careers",
+      "quote": "Competitive worldwide Total compensation, including profit shares, averages $232,448 per year per team member worldwide."
+    },
+    {
+      "label": "Uptime SLA",
+      "labelKo": "업타임 SLA",
+      "display": "up to 99.97%",
+      "value": 99.97,
+      "sourceUrl": "https://serpapi.com/",
+      "quote": "Backed by uptime SLAs of up to 99.97%."
+    },
+    {
+      "label": "Named customers on the careers page",
+      "labelKo": "채용 페이지에 명시된 고객사",
+      "display": "Nvidia, Shopify, Perplexity, Adobe, Samsung and more",
+      "value": 5,
+      "sourceUrl": "https://serpapi.com/careers/korean-developer-advocate",
+      "quote": "Our customers include Nvidia, Shopify, Perplexity, Adobe, Samsung and more."
+    }
+  ],
+  "labels": {
+    "registeredUsersEn": "Average total compensation per team member",
+    "registeredUsersKo": "팀원 1인당 평균 총보상",
+    "perkOpensEn": "Uptime SLA",
+    "perkOpensKo": "업타임 SLA",
+    "livePerksEn": "Named customers on the careers page",
+    "livePerksKo": "채용 페이지에 명시된 고객사",
+    "topEn": "Top search terms",
+    "topKo": "상위 검색어"
+  }
+}

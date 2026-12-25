@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-23",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/serpapi-com",
+  "crosscheck": "https://www.similarweb.com/website/serpapi.com/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 885852,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 716920,
+      "mom": -19.07
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      49.5
+    ],
+    [
+      "Search",
+      "검색",
+      21.8
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      10.4
+    ],
+    [
+      "Referrals",
+      "추천(외부 링크)",
+      5.5
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      5
+    ],
+    [
+      "Social",
+      "소셜",
+      3.3
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      2.3
+    ],
+    [
+      "Email",
+      "이메일",
+      2.2
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      28.1
+    ],
+    [
+      "India",
+      "인도",
+      11.7
+    ],
+    [
+      "United Kingdom",
+      "영국",
+      5.4
+    ],
+    [
+      "China",
+      "중국",
+      4.6
+    ],
+    [
+      "South Korea",
+      "한국",
+      4
+    ],
+    [
+      "Others",
+      "기타",
+      46.2
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 140,
+    "pagesPerVisit": 3.27,
+    "bounceRate": 44.55
+  },
+  "funnelSource": "https://serpapi.com/careers/korean-developer-advocate",
+  "terms": "https://serpapi.com/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/serpapi.com/overview/"
+  },
+  "targets": {
+    "visits": 800000,
+    "bounceRate": 40,
+    "referralAI": 5
+  },
+  "baselineVisits": 716920
+}

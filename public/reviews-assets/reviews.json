@@ -1,0 +1,849 @@
+{
+  "reviews": [
+    {
+      "id": "tp-6b009c4422",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Quick onboarding",
+      "titleI18n": [
+        "Quick onboarding",
+        "빠른 온보딩"
+      ],
+      "summary": [
+        "Quick onboarding, well documented, and the product does exactly what it promises.",
+        "온보딩이 빠르고 문서가 잘 되어 있으며 제품이 기대한 대로 정확히 동작한다고 평가했다."
+      ],
+      "text": "Quick onboarding, well documented, and the product does exactly what it promises.",
+      "topic": "onboarding",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6aec316f75",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The best",
+      "titleI18n": [
+        "The best",
+        "최고"
+      ],
+      "summary": [
+        "The reviewer calls it the best and praises the customer service.",
+        "최고라는 평가와 함께 고객 응대가 훌륭하다고 언급했다."
+      ],
+      "text": "The reviewer calls it the best and praises the customer service.",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6ae3c08db3",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Best product in the market",
+      "titleI18n": [
+        "Best product in the market",
+        "시장 최고의 제품"
+      ],
+      "summary": [
+        "Best product in the market with great customer service.",
+        "시장 최고의 제품이며 고객 서비스도 훌륭하다고 평가했다."
+      ],
+      "text": "Best product in the market with great customer service.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6ad1f81ccb",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Best customer care ever!",
+      "titleI18n": [
+        "Best customer care ever!",
+        "역대 최고의 고객 케어"
+      ],
+      "summary": [
+        "Praises the customer care as the best ever experienced.",
+        "고객 케어가 지금까지 받아본 것 중 최고라고 칭찬했다."
+      ],
+      "text": "Praises the customer care as the best ever experienced.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6acfb0e0bb",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-10-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "What an incredible resource",
+      "titleI18n": [
+        "What an incredible resource",
+        "정말 대단한 자료"
+      ],
+      "summary": [
+        "The help desk is fast and over-delivers; the reviewer highly recommends the service.",
+        "헬프 데스크가 빠르고 기대 이상으로 대응하며 서비스를 적극 추천한다고 밝혔다."
+      ],
+      "text": "The help desk is fast and over-delivers; the reviewer highly recommends the service.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6aba206481",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "System is amazing and results are very…",
+      "titleI18n": [
+        "System is amazing and results are very…",
+        "시스템이 훌륭하고 결과도 매우 좋음"
+      ],
+      "summary": [
+        "Results are very good and the API also works with Claude, which outsources its search to SerpApi.",
+        "검색 결과가 매우 좋고, 검색을 SerpApi에 맡기는 Claude와도 연동된다고 언급했다."
+      ],
+      "text": "Results are very good and the API also works with Claude, which outsources its search to SerpApi.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a7777898b",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-08-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great product!",
+      "titleI18n": [
+        "Great product!",
+        "훌륭한 제품"
+      ],
+      "summary": [
+        "Used extensively for SEO, AI and LLM-grounding information in search results.",
+        "SEO와 AI, LLM 그라운딩 정보를 파악하는 데 광범위하게 활용한다고 밝혔다."
+      ],
+      "text": "Used extensively for SEO, AI and LLM-grounding information in search results.",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tp-6a4f15eb18",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 5,
+      "date": "2026-07-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Very solid SaaS product",
+      "titleI18n": [
+        "Very solid SaaS product",
+        "매우 탄탄한 SaaS 제품"
+      ],
+      "summary": [
+        "Easy to start and scale; happy with Google Lens and standard Google search results.",
+        "도입과 확장이 쉬우며 Google Lens와 일반 Google 검색 결과에 만족한다고 평가했다."
+      ],
+      "text": "Easy to start and scale; happy with Google Lens and standard Google search results.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "listingUrl": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "cap-9f1a20",
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2026-11-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Easy Integration, Exceptionally Fast Support",
+      "titleI18n": [
+        "Easy Integration, Exceptionally Fast Support",
+        "쉬운 통합과 exceptionally 빠른 지원"
+      ],
+      "summary": [
+        "A founder review headlined by easy integration and exceptionally fast support.",
+        "창업자 리뷰로, 통합이 쉽고 지원이 유난히 빠르다는 평가다."
+      ],
+      "text": "A founder review headlined by easy integration and exceptionally fast support.",
+      "topic": "support",
+      "url": "https://www.capterra.com/p/252831/SerpApi/reviews",
+      "listingUrl": "https://www.capterra.com/p/252831/SerpApi/reviews",
+      "collectedAt": "2026-12-23"
+    }
+  ],
+  "ratings": [
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "G2",
+      "rating": 4.8,
+      "reviewCount": 32,
+      "url": "https://www.g2.com/products/serpapi-serpapi/reviews",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 96
+      },
+      "notes": "G2 search-result snippet (last updated 2026-11-27) shows 4.8/5 from 32 reviews: 5-star 96%, 4-star 3%, others 0%. G2 page itself returned 403 to direct fetch; figures come from the indexed G2 snippet."
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Trustpilot",
+      "rating": 4.9,
+      "reviewCount": 108,
+      "url": "https://www.trustpilot.com/review/serpapi.com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 97
+      },
+      "notes": "Trustpilot snippet: TrustScore 4.9 from 108 reviews, 97% 5-star and 3% 4-star, profile claimed Apr 2020, 23 reviews in the last 12 months. Trustpilot shows 'No recent history of asking for reviews', so it warns reviews may not be representative. Distribution cross-checked on the TrustReviews.io mirror (106 imported reviews, counts 5:103, 4:3, 3:0, 2:0, 1:0)."
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Capterra",
+      "rating": 5,
+      "reviewCount": 68,
+      "url": "https://www.capterra.com/p/252831/SerpApi",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 97
+      },
+      "notes": "Capterra snippet (last updated 2026-12-06): 5.0 from 68 reviews, feed counts 5-star 66, 4-star 2. Sub-scores shown: Ease of use 4.9, Customer service 5.0."
+    },
+    {
+      "companyId": "serpapi",
+      "company": "SerpApi",
+      "platform": "Software Advice",
+      "rating": 5,
+      "reviewCount": 68,
+      "url": "https://www.softwareadvice.com/data-extraction/serpapi-profile",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 3,
+        "5": 97
+      },
+      "notes": "Software Advice profile (sibling of Capterra): 5.0 from 68 reviews, 5-star 97%, 4-star 3%. Secondary ratings: ease of use 4.9, value for money 4.8, customer support 5.0, functionality 4.9."
+    }
+  ],
+  "feedback": [],
+  "checkedAt": "2026-12-23",
+  "officialSources": [
+    {
+      "url": "https://serpapi.com/pricing",
+      "type": "official website"
+    },
+    {
+      "url": "https://serpapi.com/careers/korean-developer-advocate",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tr-bd-1a2b",
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Startup Program: two months of follow-ups to be ghosted",
+      "titleI18n": [
+        "Startup Program: two months of follow-ups to be ghosted",
+        "스타트업 프로그램: 두 달간 팔로업만 하다 잠수당함"
+      ],
+      "summary": [
+        "Applied to the AI Startup Program in September, jumped through sales calls and a funding-proof form, then got only 'please allow me a week' replies and no decision for two months.",
+        "9월에 AI 스타트업 프로그램에 지원해 세일즈 통화와 투자 증빙 제출까지 마쳤지만, 두 달 동안 결정 없이 '일주일만 기다려 달라'는 답만 들었다고 전했다."
+      ],
+      "text": "Applied to the AI Startup Program in September, jumped through sales calls and a funding-proof form, then got only 'please allow me a week' replies and no decision for two months.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "listingUrl": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-bd-2c3d",
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Gmail registration rejected.",
+      "titleI18n": [
+        "Gmail registration rejected.",
+        "Gmail 가입 거부."
+      ],
+      "summary": [
+        "Sign-up with a Gmail address was rejected; the company replied that Gmail is not blocked and pointed to a flagged network instead.",
+        "Gmail 주소로 가입이 거부됐고, 회사는 Gmail을 차단하지 않는다며 문제는 네트워크 신뢰도 때문이라고 답했다."
+      ],
+      "text": "Sign-up with a Gmail address was rejected; the company replied that Gmail is not blocked and pointed to a flagged network instead.",
+      "topic": "eligibility",
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "listingUrl": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-bd-3e4f",
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Couldn't register and support refuse to help",
+      "titleI18n": [
+        "Couldn't register and support refuse to help",
+        "가입이 안 되고 지원팀도 도와주지 않음"
+      ],
+      "summary": [
+        "A 20-year-old UK company was flagged as a bot at sign-up even with a business email, and support said they could not help.",
+        "20년 된 영국 법인의 업무용 이메일로 가입했는데도 봇으로 판별됐고, 지원팀은 도울 수 없다고 했다고 전했다."
+      ],
+      "text": "A 20-year-old UK company was flagged as a bot at sign-up even with a business email, and support said they could not help.",
+      "topic": "eligibility",
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "listingUrl": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-bd-4f5a",
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "they rejected our verification attempt…",
+      "titleI18n": [
+        "they rejected our verification attempt…",
+        "본인 인증 시도가 거부됨"
+      ],
+      "summary": [
+        "Residential IP verification was rejected with no clear reason, and the reviewer found support unhelpful.",
+        "레지덴셜 IP 인증이 이유 설명 없이 거부됐고 지원도 도움이 되지 않았다고 평가했다."
+      ],
+      "text": "Residential IP verification was rejected with no clear reason, and the reviewer found support unhelpful.",
+      "topic": "eligibility",
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "listingUrl": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-bd-5a6b",
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Trying to use BrightData was a nightmare",
+      "titleI18n": [
+        "Trying to use BrightData was a nightmare",
+        "Bright Data 사용 시도는 악몽이었다"
+      ],
+      "summary": [
+        "An endless back-and-forth with support ended with the account blocked and the deposit not refunded.",
+        "지원팀과 끝없이 주고받은 끝에 계정이 차단되고 보증금도 환불되지 않았다고 전했다."
+      ],
+      "text": "An endless back-and-forth with support ended with the account blocked and the deposit not refunded.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "listingUrl": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-bd-6b7c",
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "AI Customer Support is terrible",
+      "titleI18n": [
+        "AI Customer Support is terrible",
+        "AI 고객 지원이 끔찍함"
+      ],
+      "summary": [
+        "The AI support keeps saying there is no problem, never escalates to a human, and issues stayed unresolved for days.",
+        "AI 지원이 문제가 없다고만 하고 사람에게 연결해 주지 않아 며칠째 문제가 해결되지 않았다고 평가했다."
+      ],
+      "text": "The AI support keeps saying there is no problem, never escalates to a human, and issues stayed unresolved for days.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "listingUrl": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ap-1a2b",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "★☆☆☆☆ I paid for Apify. A week later, my billing data was exposed.",
+      "titleI18n": [
+        "★☆☆☆☆ I paid for Apify. A week later, my billing data was exposed.",
+        "Apify 결제 후 일주일 만에 결제 정보가 노출됨"
+      ],
+      "summary": [
+        "The reviewer says the company emailed that an unauthorized party accessed account data including billing address, billing history and partial card details.",
+        "결제 일주일 뒤 회사가 결제 주소, 결제 이력, 카드 정보 일부가 외부에 노출됐다고 통지했다고 밝혔다."
+      ],
+      "text": "The reviewer says the company emailed that an unauthorized party accessed account data including billing address, billing history and partial card details.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/apify-com",
+      "listingUrl": "https://trustreviews.io/business/apify-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ap-2c3d",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Not a recommendation",
+      "titleI18n": [
+        "Not a recommendation",
+        "추천하지 않음"
+      ],
+      "summary": [
+        "Plan limits are not stated upfront and customers are repeatedly forced onto the next tier.",
+        "요금제 한도를 미리 알려주지 않고 매번 상위 요금제로 밀어붙인다고 평가했다."
+      ],
+      "text": "Plan limits are not stated upfront and customers are repeatedly forced onto the next tier.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/apify-com",
+      "listingUrl": "https://trustreviews.io/business/apify-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ap-3e4f",
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-07-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The service went down right after my…",
+      "titleI18n": [
+        "The service went down right after my…",
+        "서비스가 가입 직후 멈춤"
+      ],
+      "summary": [
+        "Service went down about four hours after adding a card, forcing the reviewer to block online payments; the $5 credit was not used.",
+        "카드를 등록한 지 4시간 만에 서비스가 멈춰 온라인 결제를 차단해야 했고 5달러 크레딧도 쓰지 못했다고 전했다."
+      ],
+      "text": "Service went down about four hours after adding a card, forcing the reviewer to block online payments; the $5 credit was not used.",
+      "topic": "reliability",
+      "url": "https://trustreviews.io/business/apify-com",
+      "listingUrl": "https://trustreviews.io/business/apify-com",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ox-1a2b",
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Atrocious customer service",
+      "titleI18n": [
+        "Atrocious customer service",
+        "형편없는 고객 서비스"
+      ],
+      "summary": [
+        "Missed sales calls and unanswered emails made the reviewer feel the company did not want their business.",
+        "세일즈 통화가 어긋나고 이메일에도 답이 없어, 회사가 거래할 의지가 없다고 느꼈다고 전했다."
+      ],
+      "text": "Missed sales calls and unanswered emails made the reviewer feel the company did not want their business.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/oxylabs-io",
+      "listingUrl": "https://trustreviews.io/business/oxylabs-io",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ox-2c3d",
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Worst customer support I've every seen…",
+      "titleI18n": [
+        "Worst customer support I've every seen…",
+        "역대 최악의 고객 지원"
+      ],
+      "summary": [
+        "A one-line review calling the customer support the worst the reviewer has experienced.",
+        "고객 지원이 지금까지 본 것 중 최악이라는 한 줄 리뷰다."
+      ],
+      "text": "A one-line review calling the customer support the worst the reviewer has experienced.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/oxylabs-io",
+      "listingUrl": "https://trustreviews.io/business/oxylabs-io",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ox-3e4f",
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-26",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Paid renewal, sudden suspension, contradictory support — never again",
+      "titleI18n": [
+        "Paid renewal, sudden suspension, contradictory support — never again",
+        "갱신 결제 후 갑작스러운 정지와 모순된 응대"
+      ],
+      "summary": [
+        "After a fourth paid month on five dedicated ISP proxies, the company announced permanent suspension the day after payment with contradictory explanations.",
+        "ISP 프록시 5개로 넷째 달 결제한 다음 날 회사가 영구 정지를 통보했고 설명도 오갔다고 전했다."
+      ],
+      "text": "After a fourth paid month on five dedicated ISP proxies, the company announced permanent suspension the day after payment with contradictory explanations.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/oxylabs-io",
+      "listingUrl": "https://trustreviews.io/business/oxylabs-io",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ox-4f5a",
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Honest support, but terrible Self-Service ISP Proxies",
+      "titleI18n": [
+        "Honest support, but terrible Self-Service ISP Proxies",
+        "지원은 성실했지만 셀프서비스 ISP 프록시는 형편없음"
+      ],
+      "summary": [
+        "Some dedicated ISP IPs were already blacklisted and all came from the same subnet; support was honest but the product disappointed.",
+        "전용 ISP IP 일부가 이미 블랙리스트에 올라 있었고 전부 같은 서브넷이었다며, 지원은 성실했지만 제품은 실망스러웠다고 평가했다."
+      ],
+      "text": "Some dedicated ISP IPs were already blacklisted and all came from the same subnet; support was honest but the product disappointed.",
+      "topic": "reliability",
+      "url": "https://trustreviews.io/business/oxylabs-io",
+      "listingUrl": "https://trustreviews.io/business/oxylabs-io",
+      "collectedAt": "2026-12-23"
+    },
+    {
+      "id": "tr-ox-5a6b",
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-09-04",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Poor service",
+      "titleI18n": [
+        "Poor service",
+        "형편없는 서비스"
+      ],
+      "summary": [
+        "The reviewer says funds were taken from the account after a couple of days without reason and small plans are pushed toward $49.",
+        "며칠 뒤 이유 없이 계정 잔액이 빠져나갔고 소액 요금제 사용자도 49달러로 밀어붙인다고 주장했다."
+      ],
+      "text": "The reviewer says funds were taken from the account after a couple of days without reason and small plans are pushed toward $49.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/oxylabs-io",
+      "listingUrl": "https://trustreviews.io/business/oxylabs-io",
+      "collectedAt": "2026-12-23"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "scrapingbee",
+      "company": "ScrapingBee",
+      "platform": "G2",
+      "rating": 4.8,
+      "reviewCount": 40,
+      "url": "https://www.g2.com/products/scrapingbee/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "G2 snippet: 4.8/5 (40), 5-star 90%, 4-star 10%; G2 AI summary says users praise ease of use and support but flag complex pricing."
+    },
+    {
+      "companyId": "scrapingbee",
+      "company": "ScrapingBee",
+      "platform": "Software Advice",
+      "rating": 4.9,
+      "reviewCount": 147,
+      "url": "https://www.softwareadvice.com/data-extraction/scrapingbee-profile/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "Snippet breakdown: 5★137, 4★10; value for money 4.7."
+    },
+    {
+      "companyId": "scraperapi",
+      "company": "ScraperAPI",
+      "platform": "G2",
+      "rating": 4.3,
+      "reviewCount": 16,
+      "url": "https://www.g2.com/products/scraper-api/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "G2 snippet: 4.3/5 (16), 5-star 68%, 4-star 25%, 1-star 6%; pricing cited as a concern."
+    },
+    {
+      "companyId": "scraperapi",
+      "company": "ScraperAPI",
+      "platform": "GetApp",
+      "rating": 4.6,
+      "reviewCount": 62,
+      "url": "https://www.getapp.com/business-intelligence-analytics-software/a/scraperapi/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "GetApp: 4.6 (62); sentiment split 1-2★ (2), 3-4★ (14), 5★ (46); value for money 4.5."
+    },
+    {
+      "companyId": "serper",
+      "company": "Serper.dev",
+      "platform": "Trustpilot",
+      "rating": 2.9,
+      "reviewCount": 6,
+      "url": "https://www.trustpilot.com/review/serper.dev",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 67,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 33
+      },
+      "notes": "Trustpilot (au/ca mirrors in snippets): TrustScore 2.9 from 6 reviews, 67% 1-star, 33% 5-star; complaints about credits expiring after 6 months."
+    },
+    {
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 361,
+      "url": "https://www.g2.com/products/bright-data/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "G2 snippet: 4.7/5 (361); the same page and compare pages also showed 356, so count varies by page."
+    },
+    {
+      "companyId": "brightdata",
+      "company": "Bright Data",
+      "platform": "Trustpilot",
+      "rating": 3.6,
+      "reviewCount": 307,
+      "url": "https://trustreviews.io/business/brightdata-com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 29,
+        "2": 4,
+        "3": 3,
+        "4": 12,
+        "5": 52
+      },
+      "notes": "Trustpilot data read through the TrustReviews.io mirror: 3.6 average over 307 reviews, counts 1★88, 2★12, 3★9, 4★38, 5★160."
+    },
+    {
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 769,
+      "url": "https://www.g2.com/products/apify/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "G2 category listing shows 4.7/5 (769); other G2 snippets showed 768/578 over time."
+    },
+    {
+      "companyId": "apify",
+      "company": "Apify",
+      "platform": "Trustpilot",
+      "rating": 4.3,
+      "reviewCount": 214,
+      "url": "https://trustreviews.io/business/apify-com",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 7,
+        "2": 2,
+        "3": 1,
+        "4": 31,
+        "5": 59
+      },
+      "notes": "Trustpilot data via TrustReviews.io mirror: 4.3 average over 214 reviews, counts 1★14, 2★4, 3★3, 4★66, 5★127."
+    },
+    {
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "G2",
+      "rating": 4.5,
+      "reviewCount": 426,
+      "url": "https://www.g2.com/products/oxylabs/reviews",
+      "collectedAt": "2026-12-23",
+      "notes": "G2 category listing: 4.5/5 (426)."
+    },
+    {
+      "companyId": "oxylabs",
+      "company": "Oxylabs",
+      "platform": "Trustpilot",
+      "rating": 3.9,
+      "reviewCount": 147,
+      "url": "https://trustreviews.io/business/oxylabs-io",
+      "collectedAt": "2026-12-23",
+      "distribution": {
+        "1": 22,
+        "2": 4,
+        "3": 1,
+        "4": 3,
+        "5": 69
+      },
+      "notes": "Trustpilot data via TrustReviews.io mirror: 3.9 average over 147 reviews, counts 1★33, 2★6, 3★1, 4★5, 5★102."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-23",
+    "pages": [],
+    "counts": {
+      "brightdata": 6,
+      "apify": 3,
+      "oxylabs": 5
+    }
+  },
+  "brandLogos": {
+    "serpapi": "/brand/agent-mochi.webp",
+    "scrapingbee": "",
+    "scraperapi": "",
+    "serper": "",
+    "brightdata": "",
+    "apify": "",
+    "oxylabs": ""
+  },
+  "names": {
+    "serpapi": "SerpApi",
+    "scrapingbee": "ScrapingBee",
+    "scraperapi": "ScraperAPI",
+    "serper": "Serper.dev",
+    "brightdata": "Bright Data",
+    "apify": "Apify",
+    "oxylabs": "Oxylabs"
+  },
+  "profiles": {
+    "serpapi": {
+      "model": [
+        "Search API / SERP data API (web scraping infrastructure)",
+        "검색 API · SERP 데이터 API (웹 스크래핑 인프라)"
+      ],
+      "price": [
+        "From $0/mo",
+        "시작가 $0/mo"
+      ],
+      "priceUrl": "https://serpapi.com/pricing",
+      "difference": [
+        "SerpApi is a real-time search API: it handles proxies, CAPTCHAs and parsing so a single GET request returns structured JSON from Google and 200+ other search engines, marketplaces and data sources.",
+        "SerpApi는 실시간 검색 API다. 프록시 처리, 캡차 해결, 파싱을 대신 해주기 때문에 GET 요청 한 번으로 구글을 비롯한 200개 이상의 검색엔진·마켓플레이스·데이터 소스에서 구조화된 JSON을 받을 수 있다."
+      ]
+    }
+  },
+  "ownId": "serpapi"
+}

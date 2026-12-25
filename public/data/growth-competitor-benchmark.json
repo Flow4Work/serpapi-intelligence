@@ -1,0 +1,151 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "SerpApi",
+      "domain": "serpapi.com",
+      "visits": 716920,
+      "mom": -19.07,
+      "search": 21.8,
+      "direct": 49.5,
+      "source": "https://vaneform.com/e/serpapi-com",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "Serper",
+      "domain": "serper.dev",
+      "visits": 257680,
+      "mom": -7.52,
+      "search": 16.4,
+      "direct": 72.7,
+      "source": "https://vaneform.com/e/serper-dev",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Google SERP API sold as prepaid credit top-ups (no subscription); positions itself as the fastest and cheapest Google Search API, explicitly comparing its price to SerpApi."
+    },
+    {
+      "name": "SearchApi",
+      "domain": "searchapi.io",
+      "visits": 112610,
+      "mom": -12.86,
+      "search": 27.8,
+      "direct": 30,
+      "source": "https://vaneform.com/e/searchapi-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "SERP API covering Google and other engines with subscription plans priced per 1,000 searches; advertises 99.9% SLA and legal protection on higher tiers."
+    },
+    {
+      "name": "DataForSEO",
+      "domain": "dataforseo.com",
+      "visits": 488730,
+      "mom": -7.36,
+      "search": 22.8,
+      "direct": 53.4,
+      "source": "https://vaneform.com/e/dataforseo-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Pay-as-you-go SERP, keywords, backlinks and AI-visibility APIs aimed at SEO platforms and LLM brand monitoring; no subscriptions, $50 minimum top-up."
+    },
+    {
+      "name": "Scrapingdog",
+      "domain": "scrapingdog.com",
+      "visits": 97880,
+      "mom": 9.14,
+      "search": 9.8,
+      "direct": 81.7,
+      "source": "https://vaneform.com/e/scrapingdog-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Low-cost scraping API with separate Google Search, Maps, Shopping and other SERP endpoints; credit-based plans from a free tier."
+    },
+    {
+      "name": "ScraperAPI",
+      "domain": "scraperapi.com",
+      "visits": 173950,
+      "mom": -0.12,
+      "search": 39.4,
+      "direct": 35.9,
+      "source": "https://vaneform.com/e/scraperapi-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "General web-scraping API with proxy rotation, structured data endpoints, an MCP server and an async scraper; largest traffic channel is search (39.4%)."
+    },
+    {
+      "name": "ScrapingBee",
+      "domain": "scrapingbee.com",
+      "visits": 156860,
+      "mom": -15.4,
+      "search": 29.8,
+      "direct": 43.9,
+      "source": "https://vaneform.com/e/scrapingbee-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Scraping API with JavaScript rendering, rotating proxies and dedicated scraping APIs; credit plans starting at a low-price Hobby tier."
+    },
+    {
+      "name": "Bright Data",
+      "domain": "brightdata.com",
+      "visits": 519540,
+      "mom": -35.28,
+      "search": 30.3,
+      "direct": 48,
+      "source": "https://vaneform.com/e/brightdata-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Large proxy network plus Web Access APIs (Unlocker, SERP, Browser) and datasets; SERP API has a free tier starting at $1 per 1k requests."
+    },
+    {
+      "name": "Apify",
+      "domain": "apify.com",
+      "visits": 4120000,
+      "mom": -0.63,
+      "search": 31.8,
+      "direct": 43.2,
+      "source": "https://vaneform.com/e/apify-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Marketplace of ready-made scrapers and Actors with a SERP-scraping category; free $5 monthly usage and platform plans from $19/mo."
+    },
+    {
+      "name": "Firecrawl",
+      "domain": "firecrawl.dev",
+      "visits": 1990000,
+      "mom": 8.79,
+      "search": 28.4,
+      "direct": 36,
+      "source": "https://vaneform.com/e/firecrawl-dev",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Search, scrape and crawl API built for AI agents and LLMs; credit-based free tier and subscription plans, growing 8.79% MoM in Nov 2026."
+    },
+    {
+      "name": "Oxylabs",
+      "domain": "oxylabs.io",
+      "visits": 450130,
+      "mom": 10.83,
+      "search": 25.9,
+      "direct": 48.1,
+      "source": "https://vaneform.com/e/oxylabs-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Proxy network plus Web Scraper API and Web Unblocker; SERP/search endpoints billed per 1k searches."
+    },
+    {
+      "name": "Zyte",
+      "domain": "zyte.com",
+      "visits": 119660,
+      "mom": -9.61,
+      "search": 12.6,
+      "direct": 62.2,
+      "source": "https://vaneform.com/e/zyte-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Scrapy-based scraping platform (Scrapy Cloud, Zyte API) from the Scrapy maintainers; API is usage-based rather than subscription-per-search."
+    }
+  ]
+}
