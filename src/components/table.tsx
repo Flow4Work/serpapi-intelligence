@@ -27,7 +27,7 @@ export function DataTable({items,columns,emptyTitle,emptyText,emptyIcon=Inbox,ac
    {columns.map((c,i)=><td key={c.label} className={c.numeric?'numeric':''}>{i===0&&onOpen?<button className="cell-button" onClick={ev=>{ev.stopPropagation();onOpen(e);}}>{c.render(e)}</button>:c.render(e)}</td>)}
    {onOpen&&<td className="out-col"><ArrowUpRight size={15}/></td>}</tr>)}</tbody></table></div>
    {!pageItems.length&&<Empty icon={emptyIcon} title={changed?t(lang,'No matching records'):emptyTitle} description={changed?t(lang,'Change the search or clear a filter.'):emptyText}>{action&&!changed&&<Button icon={Plus} onClick={action.onClick}>{action.label}</Button>}</Empty>}
-   {filtered.length>10&&<Pager lang={lang} start={activePage*10+1} end={Math.min((activePage+1)*10,filtered.length)} total={filtered.length} onPrev={()=>setPage(activePage-1)} onNext={()=>setPage(activePage+1)}/>}
+   {filtered.length>10&&<Pager lang={lang} page={activePage+1} pages={Math.ceil(filtered.length/10)} onPrev={()=>setPage(activePage-1)} onNext={()=>setPage(activePage+1)}/>}
   </div>
  </div>;
 }

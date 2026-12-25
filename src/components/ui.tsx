@@ -89,7 +89,8 @@ export function ShareOptions({lang,value,onChange}:{lang:Lang;value:string;onCha
  const selected=value.split(',').filter(Boolean);
  return <fieldset className="option-fieldset"><legend>{t(lang,'Include in report')}</legend><div className="form-grid">{Object.entries(sectionTitles).map(([id,title])=><label className="check-row" key={id}><ToggleCheck label={t(lang,title)} checked={selected.includes(id)} onChange={checked=>onChange((checked?[...selected,id]:selected.filter(x=>x!==id)).join(','))}/>{t(lang,title)}</label>)}</div></fieldset>;
 }
-export function Pager({lang,start,end,total,onPrev,onNext}:{lang:Lang;start:number;end:number;total:number;onPrev:()=>void;onNext:()=>void}){
- return <div className="pager"><span>{start}–{end} / {total}</span><div><IconButton icon={ChevronLeft} label={t(lang,'Previous')} disabled={start<=1} onClick={onPrev}/><IconButton icon={ChevronRight} label={t(lang,'Next')} disabled={end>=total} onClick={onNext}/></div></div>;
+export function Pager({lang,page,pages,onPrev,onNext}:{lang:Lang;page:number;pages:number;onPrev:()=>void;onNext:()=>void}){
+ const last=Math.max(1,pages);
+ return <div className="pager"><div><IconButton icon={ChevronLeft} label={t(lang,'Previous')} disabled={page<=1} onClick={onPrev}/><span className="pager-status" aria-live="polite"><b>{page}</b> / {last}</span><IconButton icon={ChevronRight} label={t(lang,'Next')} disabled={page>=last} onClick={onNext}/></div></div>;
 }
 export function ActionLink({href,children}:{href:string;children:ReactNode}){return <Link className="action-link" href={href}>{children}<ArrowRight size={14}/></Link>;}
