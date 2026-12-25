@@ -1,0 +1,81 @@
+{
+  "collectedAt": "2026-12-26",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore",
+  "geo": "South Korea",
+  "window": {
+    "last": [
+      "2026-11-26",
+      "2026-12-25"
+    ],
+    "prev": [
+      "2026-10-27",
+      "2026-11-25"
+    ]
+  },
+  "metric": "Google Trends search interest index (each query's 60-day peak = 100), 30-day average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(키워드별 최근 60일 최고치=100), 30일 평균",
+  "tested": 101,
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "ai 에이전트",
+      "en": "AI agents",
+      "ko": "AI 에이전트",
+      "shortEn": "AI agents",
+      "shortKo": "AI 에이전트",
+      "prev": 27.6,
+      "last": 46.2,
+      "growth": 67.1,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "ai 앱",
+      "en": "AI apps",
+      "ko": "AI 앱",
+      "shortEn": "AI apps",
+      "shortKo": "AI 앱",
+      "prev": 48.2,
+      "last": 61.7,
+      "growth": 27.9,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "ai 개발",
+      "en": "AI development",
+      "ko": "AI 개발",
+      "shortEn": "AI development",
+      "shortKo": "AI 개발",
+      "prev": 62.9,
+      "last": 69.8,
+      "growth": 10.9,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai 서비스",
+      "en": "AI services",
+      "ko": "AI 서비스",
+      "shortEn": "AI services",
+      "shortKo": "AI 서비스",
+      "prev": 44,
+      "last": 48.4,
+      "growth": 10.1,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "mcp",
+      "en": "MCP",
+      "ko": "MCP",
+      "shortEn": "MCP",
+      "shortKo": "MCP",
+      "prev": 67.6,
+      "last": 71.5,
+      "growth": 5.8,
+      "breakout": false
+    }
+  ]
+}

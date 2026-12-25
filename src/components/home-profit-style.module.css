@@ -320,7 +320,7 @@ a.compareCaption:hover{color:#ddd;text-decoration:underline}
 @media(max-width:420px){.referralMix{gap:15px}.referralMetrics{gap:8px}.referralMetrics span{font-size:11px}}
 
 /* KPI comparison: preserve slide backgrounds and use semantic goal colors. */
-.bounceCompare .compareChange>strong{color:#4ade80}
+.bounceCompare .compareChange>strong{color:#d4d4d4}
 .referralMix{justify-content:center;gap:clamp(13px,2vh,20px);padding:4px 0 8px}
 .referralHero{align-items:flex-end}
 .referralHero>div{gap:6px}
